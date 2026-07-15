@@ -1,0 +1,2 @@
+# vedha
+static website
